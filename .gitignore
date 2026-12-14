@@ -1,0 +1,23 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Keep directory structure, but never publish local datasets or outputs
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+
+# Trained model artifacts and generated metrics
+/models/**
+!/models/.gitkeep
+
+# Screenshot may contain private cloud or dataset information
+/athena_gold_screenshot.png
